@@ -1,6 +1,6 @@
 [Create a book.png](https://github.com/fk-2code/CSEC-Backend/blob/main/LibraryManagement/screen%20shots/create%20book.png)
-[Create a member.png]()
-[Delete a book.png]
+[Create a member.png](https://github.com/fk-2code/CSEC-Backend/blob/main/LibraryManagement/screen%20shots/create%20member.png)
+[Delete a book.png]()
 [Delete a member.png]
 [Read 1 book.png]
 [Read 1 member.png]
